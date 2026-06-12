@@ -1,0 +1,17 @@
+{
+  "name": "case-study-builder",
+  "metadata": {
+    "description": "Hiring case-study tooling for Claude Code."
+  },
+  "owner": {
+    "name": "LetPeopleWork",
+    "url": "https://letpeople.work"
+  },
+  "plugins": [
+    {
+      "name": "case-study-builder",
+      "source": ".",
+      "description": "Design, run & learn from hiring case studies — HR agents (designer, evaluator, debrief) that turn a role + a real challenge into a candidate case pack with an evidence-based scoring rubric."
+    }
+  ]
+}

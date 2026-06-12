@@ -1,0 +1,7 @@
+{
+  "name": "case-study-builder",
+  "description": "Design, run & learn from hiring case studies — HR agents (designer, evaluator, debrief) that turn a role + a real challenge into a candidate case pack with an evidence-based scoring rubric.",
+  "author": { "name": "LetPeopleWork", "url": "https://letpeople.work" },
+  "license": "MIT",
+  "keywords": ["hiring", "case-study", "assessment", "interviews", "scoring-rubric", "hr", "claude-code"]
+}

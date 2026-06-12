@@ -1,0 +1,7 @@
+# User content — real hiring cases and lessons live in the user's workspace, never in the toolkit repo.
+# (Real candidate data must never be committed anywhere.)
+case-studies/*
+!case-studies/.gitkeep
+!case-studies/EXAMPLE-*/
+lessons-learned/*
+!lessons-learned/README.md
