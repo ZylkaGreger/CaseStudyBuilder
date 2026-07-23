@@ -41,6 +41,15 @@ claude --plugin-dir .
 
 User content (`case-studies/`, `lessons-learned/`) lives in **your** workspace, not the plugin.
 
+## Also works in GitHub Copilot (VS Code)
+
+The same toolkit is ported to **GitHub Copilot** as three custom agents in `.github/agents/`
+(`casestudy-designer` → `casestudy-evaluator` → `casestudy-debrief`), chained with Copilot handoffs.
+Open this repo in VS Code, then pick an agent from the Copilot Chat agent picker (or type `/` and its
+name). The agents read the same `skills/assessment-practices/` library and `templates/`, and
+`.github/copilot-instructions.md` gives Copilot the repo context. If you edit an agent's rules, update
+both the Claude (`agents/*.md`) and Copilot (`.github/agents/*.agent.md`) copies so they don't drift.
+
 ## Fairness by construction
 - Rubrics contain **only job-related competencies** (max 5), each with behaviorally anchored levels.
 - Same case, same scripted probes, same rubric for **every candidate** in a round.
