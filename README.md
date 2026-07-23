@@ -47,8 +47,20 @@ The same toolkit is ported to **GitHub Copilot** as three custom agents in `.git
 (`casestudy-designer` → `casestudy-evaluator` → `casestudy-debrief`), chained with Copilot handoffs.
 Open this repo in VS Code, then pick an agent from the Copilot Chat agent picker (or type `/` and its
 name). The agents read the same `skills/assessment-practices/` library and `templates/`, and
-`.github/copilot-instructions.md` gives Copilot the repo context. If you edit an agent's rules, update
-both the Claude (`agents/*.md`) and Copilot (`.github/agents/*.agent.md`) copies so they don't drift.
+`.github/copilot-instructions.md` gives Copilot the repo context.
+
+## Also works in Microsoft 365 Copilot (Teams / Office)
+
+A **declarative-agent** build lives in `copilot/m365/` — one agent covering all three modes (M365
+Copilot has no handoffs), packaged as a Teams app you sideload. See
+[`copilot/m365/README.md`](copilot/m365/README.md) for filling in the manifest, packaging the zip, and
+optionally grounding it in the full practice library via SharePoint/OneDrive.
+
+## Three packagings, one source of truth
+
+The Claude Code plugin (`agents/`, `skills/`) is canonical. The VS Code Copilot port
+(`.github/agents/*.agent.md`) and the M365 declarative agent (`copilot/m365/declarativeAgent.json`)
+mirror it. If you change the assessment logic, update all three so they don't drift.
 
 ## Fairness by construction
 - Rubrics contain **only job-related competencies** (max 5), each with behaviorally anchored levels.
