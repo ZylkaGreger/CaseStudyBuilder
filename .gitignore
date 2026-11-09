@@ -5,3 +5,6 @@ case-studies/*
 !case-studies/EXAMPLE-*/
 lessons-learned/*
 !lessons-learned/README.md
+# nWave config (keep .nwave/config.json trackable)
+.nwave/*
+!.nwave/config.json
